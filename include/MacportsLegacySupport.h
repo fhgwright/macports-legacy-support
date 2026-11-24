@@ -494,4 +494,10 @@
 #define __MPLS_LIB_SUPPORT_ATOMIC_INCDEC64__ (__MPLS_TARGET_OSVER < 101000 \
                                               && !__MPLS_APPLE_PPC__)
 
+/* dummy kdebug_trace() */
+#define __MPLS_LIB_DUMMY_KTRACE__            (__MPLS_TARGET_OSVER < 101000)
+
+/* dummy kdebug_trace_string() */
+#define __MPLS_LIB_DUMMY_KTRACE_STRING__     (__MPLS_TARGET_OSVER < 101100)
+
 #endif /* _MACPORTS_LEGACYSUPPORTDEFS_H_ */
