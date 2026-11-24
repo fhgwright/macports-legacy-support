@@ -489,4 +489,9 @@
 /* RPP_STDIN in readpassphrase() */
 #define __MPLS_LIB_SUPPORT_RPP_STDIN__       (__MPLS_TARGET_OSVER < 101200)
 
+/* non-inline atomic increment/decrement */
+#define __MPLS_LIB_SUPPORT_ATOMIC_INCDEC__   (__MPLS_TARGET_OSVER < 101000)
+#define __MPLS_LIB_SUPPORT_ATOMIC_INCDEC64__ (__MPLS_TARGET_OSVER < 101000 \
+                                              && !__MPLS_APPLE_PPC__)
+
 #endif /* _MACPORTS_LEGACYSUPPORTDEFS_H_ */
